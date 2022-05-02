@@ -1,6 +1,6 @@
 # ca-alerts
 
-This is the serverless lambda function for polling (currently weather API) for alerts that we will push to the mobile app when determined.
+This is the serverless lambda function for polling (currently weather API) for alerts that we will push to the mobile app when determined. I started with the chron example from the serverless [docs](https://github.com/serverless/examples/tree/master/aws-node-scheduled-weather).
 
 ## purpose
 
