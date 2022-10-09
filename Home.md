@@ -16,4 +16,5 @@ I started with the chron example from the serverless [docs](https://github.com/s
 ### deployment
 deployed to AWS Lambda through the serverless CLI
 
+
 ![arch-diagram](https://drive.google.com/file/d/13Gx27jFxEDGxZQXcykchMRqhm3sCoGl3/view?usp=sharing)
